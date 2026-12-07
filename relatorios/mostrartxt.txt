@@ -1,0 +1,8 @@
+Código..............: 190
+Tipo................: CARRO
+Fabricante..........: Toyota
+Modelo..............: Federal
+Ano de fabricação...: 1990
+Valor de aquisição..: 78000.00
+Situação............: ATIVA
+
